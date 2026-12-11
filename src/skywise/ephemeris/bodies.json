@@ -1,0 +1,28 @@
+{
+  "doc": "radius_km: mean equatorial radii. Planets: IAU WGCCRE 2015 (Archinal et al. 2018, Celest. Mech. Dyn. Astron. 130:22); Moon: IAU WGCCRE mean radius; Sun: the Astronomical Almanac's 696,000 km. longitude_rate_deg_per_day: bounds on the apparent geocentric ecliptic longitude's rate, measured over 1950-2100 every 3 hours and widened by about 2%; they set the sampling of crossing searches (tests check them against the pack).",
+  "radius_km": {
+    "sun": 696000.0,
+    "moon": 1737.4,
+    "mercury": 2440.53,
+    "venus": 6051.8,
+    "earth": 6378.137,
+    "mars": 3396.19,
+    "jupiter": 71492.0,
+    "saturn": 60268.0,
+    "uranus": 25559.0,
+    "neptune": 24764.0,
+    "pluto": 1188.3
+  },
+  "longitude_rate_deg_per_day": {
+    "sun": [0.94, 1.04],
+    "moon": [11.6, 15.7],
+    "mercury": [-1.42, 2.25],
+    "venus": [-0.65, 1.29],
+    "mars": [-0.41, 0.81],
+    "jupiter": [-0.14, 0.25],
+    "saturn": [-0.085, 0.14],
+    "uranus": [-0.045, 0.068],
+    "neptune": [-0.029, 0.044],
+    "pluto": [-0.029, 0.042]
+  }
+}

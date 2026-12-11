@@ -1,0 +1,21 @@
+{
+  "doc": "Annual meteor showers with a ZHR of 10 or more, plus a few with bright meteors or occasional outbursts. Peak solar longitude λ⊙ (J2000 ecliptic, degrees), radiant at the peak (RA, Dec, degrees), entry speed V∞ (km/s), population index r, and ZHR (zenithal hourly rate; 'variable' where the shower is irregular). Activity periods are month-day spans. Values are estimates and actual activity can differ.",
+  "source": "Source: International Meteor Organization (IMO) – www.imo.net. IMO Meteor Shower Calendar 2026 (IMO INFO(3-25)), Table 5: Working List of Visual Meteor Showers.",
+  "url": "https://www.imo.net/files/meteor-shower/cal2026.pdf",
+  "retrieved": "2026-12-11",
+  "showers": [
+    {"id": "QUA", "name": "Quadrantids", "active": ["12-28", "01-12"], "peak_longitude": 283.15, "radiant": [230, 49], "speed": 41, "r": 2.1, "zhr": 80},
+    {"id": "LYR", "name": "Lyrids", "active": ["04-14", "04-30"], "peak_longitude": 32.32, "radiant": [271, 34], "speed": 49, "r": 2.1, "zhr": 18},
+    {"id": "ETA", "name": "η-Aquariids", "active": ["04-19", "05-28"], "peak_longitude": 45.5, "radiant": [338, -1], "speed": 66, "r": 2.4, "zhr": 50},
+    {"id": "SDA", "name": "Southern δ-Aquariids", "active": ["07-12", "08-23"], "peak_longitude": 128.0, "radiant": [340, -16], "speed": 41, "r": 2.5, "zhr": 25},
+    {"id": "CAP", "name": "α-Capricornids", "active": ["07-03", "08-15"], "peak_longitude": 128.0, "radiant": [307, -10], "speed": 23, "r": 2.5, "zhr": 5, "note": "slow, often bright meteors and fireballs"},
+    {"id": "PER", "name": "Perseids", "active": ["07-17", "08-24"], "peak_longitude": 140.0, "radiant": [48, 58], "speed": 59, "r": 2.2, "zhr": 100},
+    {"id": "DRA", "name": "Draconids", "active": ["10-06", "10-10"], "peak_longitude": 195.4, "radiant": [262, 54], "speed": 20, "r": 2.6, "zhr": 5, "note": "occasional outbursts"},
+    {"id": "ORI", "name": "Orionids", "active": ["10-02", "11-07"], "peak_longitude": 208.0, "radiant": [95, 16], "speed": 66, "r": 2.5, "zhr": 20},
+    {"id": "STA", "name": "Southern Taurids", "active": ["09-20", "11-20"], "peak_longitude": 223.0, "radiant": [52, 15], "speed": 27, "r": 2.3, "zhr": 7, "note": "slow fireballs in some years"},
+    {"id": "NTA", "name": "Northern Taurids", "active": ["10-20", "12-10"], "peak_longitude": 230.0, "radiant": [58, 22], "speed": 29, "r": 2.3, "zhr": 5, "note": "slow fireballs in some years"},
+    {"id": "LEO", "name": "Leonids", "active": ["11-06", "11-30"], "peak_longitude": 235.27, "radiant": [152, 22], "speed": 71, "r": 2.5, "zhr": 15, "note": "storms in some years"},
+    {"id": "GEM", "name": "Geminids", "active": ["12-04", "12-20"], "peak_longitude": 262.2, "radiant": [112, 33], "speed": 35, "r": 2.6, "zhr": 150},
+    {"id": "URS", "name": "Ursids", "active": ["12-17", "12-26"], "peak_longitude": 270.7, "radiant": [217, 76], "speed": 33, "r": 2.8, "zhr": 10}
+  ]
+}

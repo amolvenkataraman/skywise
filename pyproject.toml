@@ -1,0 +1,56 @@
+[project]
+name = "skywise"
+version = "0.1.0a1"
+description = "Offline astronomy from a small data pack: where the Sun, Moon and planets are, when they rise and set, moon phases, seasons, eclipses and other sky events, and calendar instants, 1950-2100."
+readme = "README.md"
+license = "Apache-2.0 OR MIT"
+license-files = ["LICENSE-APACHE", "LICENSE-MIT", "NOTICE"]
+authors = [{ name = "Amol Venkataraman" }]
+keywords = ["astronomy", "ephemeris", "sunrise", "sunset", "moon phase", "planets", "eclipse", "meteor shower", "offline", "panchang", "sidereal"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Astronomy",
+    "Typing :: Typed",
+]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.urls]
+Homepage = "https://github.com/amolvenkataraman/skywise"
+Source = "https://github.com/amolvenkataraman/skywise"
+Issues = "https://github.com/amolvenkataraman/skywise/issues"
+Accuracy = "https://github.com/amolvenkataraman/skywise/blob/main/docs/accuracy.md"
+
+[dependency-groups]
+# build the data pack and check it against references; never needed at runtime
+build = ["jplephem>=2.22", "skyfield>=1.49", "pyerfa>=2.0.1"]
+dev = ["pytest>=8", "ruff>=0.6", { include-group = "build" }]
+
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/skywise"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "N", "SIM", "NPY", "RUF"]
+ignore = ["SIM300", "RUF001", "RUF002", "RUF003"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"

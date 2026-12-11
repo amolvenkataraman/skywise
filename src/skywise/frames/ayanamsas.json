@@ -1,0 +1,12 @@
+{
+  "doc": "Sidereal zodiacs: the ayanamsa (tropical minus sidereal longitude) at an epoch, carried to other dates by the general precession in longitude (IAU 2006). `true_at_epoch`: the value includes nutation in longitude at the epoch (the mean value is the value minus Δψ there). Sidereal longitudes are tropical apparent longitudes minus the true ayanamsa (mean plus Δψ), so they are free of nutation.",
+  "zodiacs": {
+    "lahiri": {
+      "name": "Lahiri (Chitrapaksha)",
+      "epoch_tt": "1956-03-21T00:00:00",
+      "degrees": 23.250182778,
+      "true_at_epoch": true,
+      "source": "Indian Astronomical Ephemeris: 23°15′00.658″ at 1956 March 21, 0h ET, the value of the Calendar Reform Committee (1955) as adopted by the Positional Astronomy Centre; treated as a true value, which reproduces the Ephemeris' tables (Swiss Ephemeris documentation, §2.7)."
+    }
+  }
+}

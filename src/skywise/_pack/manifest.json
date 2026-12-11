@@ -1,0 +1,662 @@
+{
+ "family": "wise",
+ "library": "skywise",
+ "pack_version": "2026.12",
+ "manifest_spec": "1.0",
+ "generated": "2026-12-11",
+ "bundles": [
+  {
+   "id": "sky-core",
+   "files": [
+    "ephemeris-emb",
+    "ephemeris-moon",
+    "ephemeris-sun",
+    "ephemeris-mercury",
+    "ephemeris-venus",
+    "ephemeris-mars",
+    "ephemeris-jupiter",
+    "ephemeris-saturn",
+    "ephemeris-uranus",
+    "ephemeris-neptune",
+    "ephemeris-pluto",
+    "leap-seconds",
+    "delta-t"
+   ]
+  }
+ ],
+ "constants": {
+  "earth_moon_mass_ratio": 81.30056822149722
+ },
+ "files": [
+  {
+   "id": "ephemeris-emb",
+   "path": "ephemeris/emb.npy",
+   "bytes": 157448,
+   "sha256": "223f6c2da3e508f5fca8a41199b00d421a5c473fe42fce49616cc7b4b363b891",
+   "format": {
+    "kind": "chebyshev",
+    "spec": "docs/pack-format.md#chebyshev-tables",
+    "start": -18627.5,
+    "span": 128,
+    "argument": "TT days from J2000.0",
+    "components": [
+     "x",
+     "y",
+     "z"
+    ],
+    "units": "au",
+    "frame": "ICRF",
+    "center": "ssb",
+    "dtype": "<f8",
+    "tolerance_au": 1.2e-09,
+    "worst_error_au": 1.074e-09
+   },
+   "describes": "Earth Barycenter from the solar system barycentre: geometric position, ICRF axes, au",
+   "coverage": {
+    "regions": null,
+    "bbox": null,
+    "time": [
+     "1949-01-01",
+     "2102-01-01"
+    ],
+    "quality": "high"
+   },
+   "sources": [
+    {
+     "name": "JPL planetary and lunar ephemeris DE440 (de440s.bsp)",
+     "url": "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440s.bsp",
+     "licence": "US-Government-Work",
+     "retrieved": "2026-12-11",
+     "attribution": "Positions from the JPL planetary and lunar ephemeris DE440 (Park, R. S., Folkner, W. M., Williams, J. G. & Boggs, D. H. 2021, AJ 161:105), courtesy NASA/JPL-Caltech."
+    }
+   ],
+   "licence": "US-Government-Work",
+   "attribution": "Positions from the JPL planetary and lunar ephemeris DE440 (Park, R. S., Folkner, W. M., Williams, J. G. & Boggs, D. H. 2021, AJ 161:105), courtesy NASA/JPL-Caltech.",
+   "share_alike": false,
+   "depends_on": [],
+   "replaces": null
+  },
+  {
+   "id": "ephemeris-moon",
+   "path": "ephemeris/moon.npy",
+   "bytes": 1676768,
+   "sha256": "4e144704e3b6e309b92f911e9edf55fc747563c2abc3fbecf7322523ed4a1ae1",
+   "format": {
+    "kind": "chebyshev",
+    "spec": "docs/pack-format.md#chebyshev-tables",
+    "start": -18627.5,
+    "span": 16,
+    "argument": "TT days from J2000.0",
+    "components": [
+     "x",
+     "y",
+     "z"
+    ],
+    "units": "au",
+    "frame": "ICRF",
+    "center": "earth",
+    "dtype": "<f8",
+    "tolerance_au": 1.2e-11,
+    "worst_error_au": 4.373e-12
+   },
+   "describes": "Moon from the Earth's centre: geometric position, ICRF axes, au",
+   "coverage": {
+    "regions": null,
+    "bbox": null,
+    "time": [
+     "1949-01-01",
+     "2102-01-01"
+    ],
+    "quality": "high"
+   },
+   "sources": [
+    {
+     "name": "JPL planetary and lunar ephemeris DE440 (de440s.bsp)",
+     "url": "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440s.bsp",
+     "licence": "US-Government-Work",
+     "retrieved": "2026-12-11",
+     "attribution": "Positions from the JPL planetary and lunar ephemeris DE440 (Park, R. S., Folkner, W. M., Williams, J. G. & Boggs, D. H. 2021, AJ 161:105), courtesy NASA/JPL-Caltech."
+    }
+   ],
+   "licence": "US-Government-Work",
+   "attribution": "Positions from the JPL planetary and lunar ephemeris DE440 (Park, R. S., Folkner, W. M., Williams, J. G. & Boggs, D. H. 2021, AJ 161:105), courtesy NASA/JPL-Caltech.",
+   "share_alike": false,
+   "depends_on": [],
+   "replaces": null
+  },
+  {
+   "id": "ephemeris-sun",
+   "path": "ephemeris/sun.npy",
+   "bytes": 136472,
+   "sha256": "6f8d728ee96058abd952e135d5bc28eb73855ed3cd409629b454f281b79c0956",
+   "format": {
+    "kind": "chebyshev",
+    "spec": "docs/pack-format.md#chebyshev-tables",
+    "start": -18627.5,
+    "span": 128,
+    "argument": "TT days from J2000.0",
+    "components": [
+     "x",
+     "y",
+     "z"
+    ],
+    "units": "au",
+    "frame": "ICRF",
+    "center": "ssb",
+    "dtype": "<f8",
+    "tolerance_au": 4.7e-09,
+    "worst_error_au": 1.667e-09
+   },
+   "describes": "Sun from the solar system barycentre: geometric position, ICRF axes, au",
+   "coverage": {
+    "regions": null,
+    "bbox": null,
+    "time": [
+     "1949-01-01",
+     "2102-01-01"
+    ],
+    "quality": "high"
+   },
+   "sources": [
+    {
+     "name": "JPL planetary and lunar ephemeris DE440 (de440s.bsp)",
+     "url": "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440s.bsp",
+     "licence": "US-Government-Work",
+     "retrieved": "2026-12-11",
+     "attribution": "Positions from the JPL planetary and lunar ephemeris DE440 (Park, R. S., Folkner, W. M., Williams, J. G. & Boggs, D. H. 2021, AJ 161:105), courtesy NASA/JPL-Caltech."
+    }
+   ],
+   "licence": "US-Government-Work",
+   "attribution": "Positions from the JPL planetary and lunar ephemeris DE440 (Park, R. S., Folkner, W. M., Williams, J. G. & Boggs, D. H. 2021, AJ 161:105), courtesy NASA/JPL-Caltech.",
+   "share_alike": false,
+   "depends_on": [],
+   "replaces": null
+  },
+  {
+   "id": "ephemeris-mercury",
+   "path": "ephemeris/mercury.npy",
+   "bytes": 796760,
+   "sha256": "a843a6afdea5cd8a0205ba6710eb79db2651d0f8ed1455f2fdabea4bffd06a94",
+   "format": {
+    "kind": "chebyshev",
+    "spec": "docs/pack-format.md#chebyshev-tables",
+    "start": -18627.5,
+    "span": 32,
+    "argument": "TT days from J2000.0",
+    "components": [
+     "x",
+     "y",
+     "z"
+    ],
+    "units": "au",
+    "frame": "ICRF",
+    "center": "ssb",
+    "dtype": "<f8",
+    "tolerance_au": 2.6e-09,
+    "worst_error_au": 6.385e-10
+   },
+   "describes": "Mercury from the solar system barycentre: geometric position, ICRF axes, au",
+   "coverage": {
+    "regions": null,
+    "bbox": null,
+    "time": [
+     "1949-01-01",
+     "2102-01-01"
+    ],
+    "quality": "high"
+   },
+   "sources": [
+    {
+     "name": "JPL planetary and lunar ephemeris DE440 (de440s.bsp)",
+     "url": "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440s.bsp",
+     "licence": "US-Government-Work",
+     "retrieved": "2026-12-11",
+     "attribution": "Positions from the JPL planetary and lunar ephemeris DE440 (Park, R. S., Folkner, W. M., Williams, J. G. & Boggs, D. H. 2021, AJ 161:105), courtesy NASA/JPL-Caltech."
+    }
+   ],
+   "licence": "US-Government-Work",
+   "attribution": "Positions from the JPL planetary and lunar ephemeris DE440 (Park, R. S., Folkner, W. M., Williams, J. G. & Boggs, D. H. 2021, AJ 161:105), courtesy NASA/JPL-Caltech.",
+   "share_alike": false,
+   "depends_on": [],
+   "replaces": null
+  },
+  {
+   "id": "ephemeris-venus",
+   "path": "ephemeris/venus.npy",
+   "bytes": 157448,
+   "sha256": "fe8327c4e9d333e0ddc018c53a99cc1e7329f881c05483b53b9cc4fdb0931aa0",
+   "format": {
+    "kind": "chebyshev",
+    "spec": "docs/pack-format.md#chebyshev-tables",
+    "start": -18627.5,
+    "span": 128,
+    "argument": "TT days from J2000.0",
+    "components": [
+     "x",
+     "y",
+     "z"
+    ],
+    "units": "au",
+    "frame": "ICRF",
+    "center": "ssb",
+    "dtype": "<f8",
+    "tolerance_au": 1.2e-09,
+    "worst_error_au": 7.583e-10
+   },
+   "describes": "Venus from the solar system barycentre: geometric position, ICRF axes, au",
+   "coverage": {
+    "regions": null,
+    "bbox": null,
+    "time": [
+     "1949-01-01",
+     "2102-01-01"
+    ],
+    "quality": "high"
+   },
+   "sources": [
+    {
+     "name": "JPL planetary and lunar ephemeris DE440 (de440s.bsp)",
+     "url": "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440s.bsp",
+     "licence": "US-Government-Work",
+     "retrieved": "2026-12-11",
+     "attribution": "Positions from the JPL planetary and lunar ephemeris DE440 (Park, R. S., Folkner, W. M., Williams, J. G. & Boggs, D. H. 2021, AJ 161:105), courtesy NASA/JPL-Caltech."
+    }
+   ],
+   "licence": "US-Government-Work",
+   "attribution": "Positions from the JPL planetary and lunar ephemeris DE440 (Park, R. S., Folkner, W. M., Williams, J. G. & Boggs, D. H. 2021, AJ 161:105), courtesy NASA/JPL-Caltech.",
+   "share_alike": false,
+   "depends_on": [],
+   "replaces": null
+  },
+  {
+   "id": "ephemeris-mars",
+   "path": "ephemeris/mars.npy",
+   "bytes": 115496,
+   "sha256": "4fc7c7cf3771e94121946cf722b78c6244720fd2d9c2bf97b06f04fe24d0898c",
+   "format": {
+    "kind": "chebyshev",
+    "spec": "docs/pack-format.md#chebyshev-tables",
+    "start": -18627.5,
+    "span": 128,
+    "argument": "TT days from J2000.0",
+    "components": [
+     "x",
+     "y",
+     "z"
+    ],
+    "units": "au",
+    "frame": "ICRF",
+    "center": "ssb",
+    "dtype": "<f8",
+    "tolerance_au": 1.8e-09,
+    "worst_error_au": 6.384e-10
+   },
+   "describes": "Mars Barycenter from the solar system barycentre: geometric position, ICRF axes, au",
+   "coverage": {
+    "regions": null,
+    "bbox": null,
+    "time": [
+     "1949-01-01",
+     "2102-01-01"
+    ],
+    "quality": "high"
+   },
+   "sources": [
+    {
+     "name": "JPL planetary and lunar ephemeris DE440 (de440s.bsp)",
+     "url": "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440s.bsp",
+     "licence": "US-Government-Work",
+     "retrieved": "2026-12-11",
+     "attribution": "Positions from the JPL planetary and lunar ephemeris DE440 (Park, R. S., Folkner, W. M., Williams, J. G. & Boggs, D. H. 2021, AJ 161:105), courtesy NASA/JPL-Caltech."
+    }
+   ],
+   "licence": "US-Government-Work",
+   "attribution": "Positions from the JPL planetary and lunar ephemeris DE440 (Park, R. S., Folkner, W. M., Williams, J. G. & Boggs, D. H. 2021, AJ 161:105), courtesy NASA/JPL-Caltech.",
+   "share_alike": false,
+   "depends_on": [],
+   "replaces": null
+  },
+  {
+   "id": "ephemeris-jupiter",
+   "path": "ephemeris/jupiter.npy",
+   "bytes": 29168,
+   "sha256": "6bbd1b59cd40302ca96aebcff128540718dcd0e88e622948a5751d38a8e25dbb",
+   "format": {
+    "kind": "chebyshev",
+    "spec": "docs/pack-format.md#chebyshev-tables",
+    "start": -18627.5,
+    "span": 512,
+    "argument": "TT days from J2000.0",
+    "components": [
+     "x",
+     "y",
+     "z"
+    ],
+    "units": "au",
+    "frame": "ICRF",
+    "center": "ssb",
+    "dtype": "<f8",
+    "tolerance_au": 1.9e-08,
+    "worst_error_au": 1.232e-09
+   },
+   "describes": "Jupiter Barycenter from the solar system barycentre: geometric position, ICRF axes, au",
+   "coverage": {
+    "regions": null,
+    "bbox": null,
+    "time": [
+     "1949-01-01",
+     "2102-01-01"
+    ],
+    "quality": "high"
+   },
+   "sources": [
+    {
+     "name": "JPL planetary and lunar ephemeris DE440 (de440s.bsp)",
+     "url": "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440s.bsp",
+     "licence": "US-Government-Work",
+     "retrieved": "2026-12-11",
+     "attribution": "Positions from the JPL planetary and lunar ephemeris DE440 (Park, R. S., Folkner, W. M., Williams, J. G. & Boggs, D. H. 2021, AJ 161:105), courtesy NASA/JPL-Caltech."
+    }
+   ],
+   "licence": "US-Government-Work",
+   "attribution": "Positions from the JPL planetary and lunar ephemeris DE440 (Park, R. S., Folkner, W. M., Williams, J. G. & Boggs, D. H. 2021, AJ 161:105), courtesy NASA/JPL-Caltech.",
+   "share_alike": false,
+   "depends_on": [],
+   "replaces": null
+  },
+  {
+   "id": "ephemeris-saturn",
+   "path": "ephemeris/saturn.npy",
+   "bytes": 21248,
+   "sha256": "a74e35176e8324808658d10c4b54fb7c5721f761a2c47e42cd657ec860df4443",
+   "format": {
+    "kind": "chebyshev",
+    "spec": "docs/pack-format.md#chebyshev-tables",
+    "start": -18627.5,
+    "span": 512,
+    "argument": "TT days from J2000.0",
+    "components": [
+     "x",
+     "y",
+     "z"
+    ],
+    "units": "au",
+    "frame": "ICRF",
+    "center": "ssb",
+    "dtype": "<f8",
+    "tolerance_au": 3.9e-08,
+    "worst_error_au": 6.309e-10
+   },
+   "describes": "Saturn Barycenter from the solar system barycentre: geometric position, ICRF axes, au",
+   "coverage": {
+    "regions": null,
+    "bbox": null,
+    "time": [
+     "1949-01-01",
+     "2102-01-01"
+    ],
+    "quality": "high"
+   },
+   "sources": [
+    {
+     "name": "JPL planetary and lunar ephemeris DE440 (de440s.bsp)",
+     "url": "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440s.bsp",
+     "licence": "US-Government-Work",
+     "retrieved": "2026-12-11",
+     "attribution": "Positions from the JPL planetary and lunar ephemeris DE440 (Park, R. S., Folkner, W. M., Williams, J. G. & Boggs, D. H. 2021, AJ 161:105), courtesy NASA/JPL-Caltech."
+    }
+   ],
+   "licence": "US-Government-Work",
+   "attribution": "Positions from the JPL planetary and lunar ephemeris DE440 (Park, R. S., Folkner, W. M., Williams, J. G. & Boggs, D. H. 2021, AJ 161:105), courtesy NASA/JPL-Caltech.",
+   "share_alike": false,
+   "depends_on": [],
+   "replaces": null
+  },
+  {
+   "id": "ephemeris-uranus",
+   "path": "ephemeris/uranus.npy",
+   "bytes": 15968,
+   "sha256": "f3c88702040e3c33a0b96d1189ee730a2c41d0fb435f13418de45dc05534a5d6",
+   "format": {
+    "kind": "chebyshev",
+    "spec": "docs/pack-format.md#chebyshev-tables",
+    "start": -18627.5,
+    "span": 512,
+    "argument": "TT days from J2000.0",
+    "components": [
+     "x",
+     "y",
+     "z"
+    ],
+    "units": "au",
+    "frame": "ICRF",
+    "center": "ssb",
+    "dtype": "<f8",
+    "tolerance_au": 8e-08,
+    "worst_error_au": 3.919e-10
+   },
+   "describes": "Uranus Barycenter from the solar system barycentre: geometric position, ICRF axes, au",
+   "coverage": {
+    "regions": null,
+    "bbox": null,
+    "time": [
+     "1949-01-01",
+     "2102-01-01"
+    ],
+    "quality": "high"
+   },
+   "sources": [
+    {
+     "name": "JPL planetary and lunar ephemeris DE440 (de440s.bsp)",
+     "url": "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440s.bsp",
+     "licence": "US-Government-Work",
+     "retrieved": "2026-12-11",
+     "attribution": "Positions from the JPL planetary and lunar ephemeris DE440 (Park, R. S., Folkner, W. M., Williams, J. G. & Boggs, D. H. 2021, AJ 161:105), courtesy NASA/JPL-Caltech."
+    }
+   ],
+   "licence": "US-Government-Work",
+   "attribution": "Positions from the JPL planetary and lunar ephemeris DE440 (Park, R. S., Folkner, W. M., Williams, J. G. & Boggs, D. H. 2021, AJ 161:105), courtesy NASA/JPL-Caltech.",
+   "share_alike": false,
+   "depends_on": [],
+   "replaces": null
+  },
+  {
+   "id": "ephemeris-neptune",
+   "path": "ephemeris/neptune.npy",
+   "bytes": 15968,
+   "sha256": "bd815c52c4c37f1ce363fb15a37284a331dd6689b4b54cddbef925db1249066b",
+   "format": {
+    "kind": "chebyshev",
+    "spec": "docs/pack-format.md#chebyshev-tables",
+    "start": -18627.5,
+    "span": 512,
+    "argument": "TT days from J2000.0",
+    "components": [
+     "x",
+     "y",
+     "z"
+    ],
+    "units": "au",
+    "frame": "ICRF",
+    "center": "ssb",
+    "dtype": "<f8",
+    "tolerance_au": 1.4e-07,
+    "worst_error_au": 5.054e-11
+   },
+   "describes": "Neptune Barycenter from the solar system barycentre: geometric position, ICRF axes, au",
+   "coverage": {
+    "regions": null,
+    "bbox": null,
+    "time": [
+     "1949-01-01",
+     "2102-01-01"
+    ],
+    "quality": "high"
+   },
+   "sources": [
+    {
+     "name": "JPL planetary and lunar ephemeris DE440 (de440s.bsp)",
+     "url": "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440s.bsp",
+     "licence": "US-Government-Work",
+     "retrieved": "2026-12-11",
+     "attribution": "Positions from the JPL planetary and lunar ephemeris DE440 (Park, R. S., Folkner, W. M., Williams, J. G. & Boggs, D. H. 2021, AJ 161:105), courtesy NASA/JPL-Caltech."
+    }
+   ],
+   "licence": "US-Government-Work",
+   "attribution": "Positions from the JPL planetary and lunar ephemeris DE440 (Park, R. S., Folkner, W. M., Williams, J. G. & Boggs, D. H. 2021, AJ 161:105), courtesy NASA/JPL-Caltech.",
+   "share_alike": false,
+   "depends_on": [],
+   "replaces": null
+  },
+  {
+   "id": "ephemeris-pluto",
+   "path": "ephemeris/pluto.npy",
+   "bytes": 15968,
+   "sha256": "ce026052456afca50ba8cc12fefe63b592dab6825ad549d295f9eff1c23269ca",
+   "format": {
+    "kind": "chebyshev",
+    "spec": "docs/pack-format.md#chebyshev-tables",
+    "start": -18627.5,
+    "span": 512,
+    "argument": "TT days from J2000.0",
+    "components": [
+     "x",
+     "y",
+     "z"
+    ],
+    "units": "au",
+    "frame": "ICRF",
+    "center": "ssb",
+    "dtype": "<f8",
+    "tolerance_au": 1.4e-07,
+    "worst_error_au": 3.158e-11
+   },
+   "describes": "Pluto Barycenter from the solar system barycentre: geometric position, ICRF axes, au",
+   "coverage": {
+    "regions": null,
+    "bbox": null,
+    "time": [
+     "1949-01-01",
+     "2102-01-01"
+    ],
+    "quality": "high"
+   },
+   "sources": [
+    {
+     "name": "JPL planetary and lunar ephemeris DE440 (de440s.bsp)",
+     "url": "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440s.bsp",
+     "licence": "US-Government-Work",
+     "retrieved": "2026-12-11",
+     "attribution": "Positions from the JPL planetary and lunar ephemeris DE440 (Park, R. S., Folkner, W. M., Williams, J. G. & Boggs, D. H. 2021, AJ 161:105), courtesy NASA/JPL-Caltech."
+    }
+   ],
+   "licence": "US-Government-Work",
+   "attribution": "Positions from the JPL planetary and lunar ephemeris DE440 (Park, R. S., Folkner, W. M., Williams, J. G. & Boggs, D. H. 2021, AJ 161:105), courtesy NASA/JPL-Caltech.",
+   "share_alike": false,
+   "depends_on": [],
+   "replaces": null
+  },
+  {
+   "id": "leap-seconds",
+   "path": "time/leap-seconds.json",
+   "bytes": 1013,
+   "sha256": "fa0e4f4a2375c9bf7ee19dc0bafd3a251efdd78733a61573db07bc9e8b3340e8",
+   "format": {
+    "kind": "json"
+   },
+   "describes": "TAI−UTC from 1972, from IERS Bulletin C",
+   "coverage": {
+    "regions": null,
+    "bbox": null,
+    "time": [
+     "1972-01-01",
+     "2027-06-28"
+    ],
+    "quality": "high"
+   },
+   "sources": [
+    {
+     "name": "IERS leap-seconds.list (Bulletin C)",
+     "url": "https://hpiers.obspm.fr/iers/bul/bulc/ntp/leap-seconds.list",
+     "licence": "Public-Domain",
+     "retrieved": "2026-12-11",
+     "attribution": ""
+    }
+   ],
+   "licence": "Public-Domain",
+   "attribution": "",
+   "share_alike": false,
+   "depends_on": [],
+   "replaces": null
+  },
+  {
+   "id": "delta-t",
+   "path": "time/delta-t.npy",
+   "bytes": 53552,
+   "sha256": "f67b048eef11cd5533e1f29f30d5253106375264125d1e73234764b3876bb921",
+   "format": {
+    "kind": "npy",
+    "columns": [
+     "tt_days_from_j2000",
+     "delta_t_seconds"
+    ],
+    "dtype": "<f8",
+    "observed_until": "2026-12-10",
+    "predicted_by_bulletin_a_until": "2027-12-17",
+    "extrapolation_rate_s_per_year": 0.002
+   },
+   "describes": "ΔT = TT − UT1 in seconds against TT days from J2000.0: measured to 2026-12-10, IERS predictions to 2027-12-17, extrapolated after that",
+   "coverage": {
+    "regions": null,
+    "bbox": null,
+    "time": [
+     "1949-01-01",
+     "2102-01-01"
+    ],
+    "quality": "high"
+   },
+   "sources": [
+    {
+     "name": "USNO historic ΔT (historic_deltat.data; McCarthy & Babcock 1986)",
+     "url": "https://maia.usno.navy.mil/ser7/historic_deltat.data",
+     "licence": "US-Government-Work",
+     "retrieved": "2026-12-11",
+     "attribution": "ΔT before 1962 from the US Naval Observatory."
+    },
+    {
+     "name": "IERS EOP 20 C04 Earth orientation series (eopc04.1962-now)",
+     "url": "https://hpiers.obspm.fr/iers/eop/eopc04/eopc04.1962-now",
+     "licence": "IERS-free-with-citation",
+     "retrieved": "2026-12-11",
+     "attribution": "UT1−UTC from the IERS EOP 20 C04 series (IERS Earth Orientation Centre, Paris Observatory)."
+    },
+    {
+     "name": "USNO TAI−UTC history (tai-utc.dat)",
+     "url": "https://maia.usno.navy.mil/ser7/tai-utc.dat",
+     "licence": "US-Government-Work",
+     "retrieved": "2026-12-11",
+     "attribution": ""
+    },
+    {
+     "name": "IERS Bulletin A, USNO finals2000A.all (recent and predicted UT1−UTC)",
+     "url": "https://maia.usno.navy.mil/ser7/finals2000A.all",
+     "licence": "US-Government-Work",
+     "retrieved": "2026-12-11",
+     "attribution": "Recent and predicted UT1−UTC from IERS Bulletin A (US Naval Observatory)."
+    },
+    {
+     "name": "Stephenson, Morrison & Hohenkerk 2016, Proc. R. Soc. A 472:20160404 (long-term ΔT parabola)",
+     "url": "https://doi.org/10.1098/rspa.2016.0404",
+     "licence": "CC-BY-4.0",
+     "retrieved": "2026-12-11",
+     "attribution": "ΔT after the last IERS prediction extrapolated with the curvature of Stephenson, Morrison & Hohenkerk (2016), CC BY 4.0."
+    }
+   ],
+   "licence": "CC-BY-4.0 AND IERS-free-with-citation AND US-Government-Work",
+   "attribution": "ΔT before 1962 from the US Naval Observatory. UT1−UTC from the IERS EOP 20 C04 series (IERS Earth Orientation Centre, Paris Observatory). Recent and predicted UT1−UTC from IERS Bulletin A (US Naval Observatory). ΔT after the last IERS prediction extrapolated with the curvature of Stephenson, Morrison & Hohenkerk (2016), CC BY 4.0.",
+   "share_alike": false,
+   "depends_on": [],
+   "replaces": null
+  }
+ ]
+}

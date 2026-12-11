@@ -1,0 +1,18 @@
+{
+  "doc": "Chebyshev layout of each ephemeris table: span in days and terms per span, chosen by measurement (smallest size meeting the tolerance). The tolerance is the largest position error allowed, in au: about 1 milliarcsecond at the body's closest approach to the Earth (for the EMB, at Venus' closest approach, since every geocentric direction depends on it). The build checks every span against DE440 and fails if a table misses its tolerance.",
+  "start": "1949-01-01",
+  "end": "2102-01-01",
+  "tables": {
+    "emb":     {"center": "ssb",   "target": "earth barycenter",   "span": 128, "terms": 15, "tolerance_au": 1.2e-9},
+    "moon":    {"center": "earth", "target": "moon",               "span": 16,  "terms": 20, "tolerance_au": 1.2e-11},
+    "sun":     {"center": "ssb",   "target": "sun",                "span": 128, "terms": 13, "tolerance_au": 4.7e-9},
+    "mercury": {"center": "ssb",   "target": "mercury",            "span": 32,  "terms": 19, "tolerance_au": 2.6e-9},
+    "venus":   {"center": "ssb",   "target": "venus",              "span": 128, "terms": 15, "tolerance_au": 1.2e-9},
+    "mars":    {"center": "ssb",   "target": "mars barycenter",    "span": 128, "terms": 11, "tolerance_au": 1.8e-9},
+    "jupiter": {"center": "ssb",   "target": "jupiter barycenter", "span": 512, "terms": 11, "tolerance_au": 1.9e-8},
+    "saturn":  {"center": "ssb",   "target": "saturn barycenter",  "span": 512, "terms": 8,  "tolerance_au": 3.9e-8},
+    "uranus":  {"center": "ssb",   "target": "uranus barycenter",  "span": 512, "terms": 6,  "tolerance_au": 8.0e-8},
+    "neptune": {"center": "ssb",   "target": "neptune barycenter", "span": 512, "terms": 6,  "tolerance_au": 1.4e-7},
+    "pluto":   {"center": "ssb",   "target": "pluto barycenter",   "span": 512, "terms": 6,  "tolerance_au": 1.4e-7}
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "doc": "Thresholds and constants for sky events (sky.py).",
+  "bright_planets": ["mercury", "venus", "mars", "jupiter", "saturn"],
+  "outer_planets": ["mars", "jupiter", "saturn", "uranus", "neptune"],
+  "conjunction_max_degrees": {"planets": 2.0, "moon": 2.0,
+    "doc": "Conjunctions in ecliptic longitude are reported when the bodies are this close."},
+  "occultation_screen_degrees": 1.4,
+  "occultation_doc": "Moon-planet conjunctions are tested for an occultation only when closer than this geocentrically: the Moon's radius (≤0.28°) plus its largest parallax (≤1.03°) plus margin.",
+  "supermoon_max_km": 360000,
+  "supermoon_doc": "A full moon closer than 360,000 km (centre to centre). A popular definition; there is no official one.",
+  "eclipses": {
+    "doc": "NASA's Five Millennium Canon conventions (Espenak & Meeus, NASA TP-2009-214172/214173; eclipse.gsfc.nasa.gov/LEcat5/shadow.html): Earth's shadow enlarged by Danjon's method (Earth's radius plus 1/85, with the oblateness factor 0.998340), and the Moon's radius as k Earth radii: 0.2725076 for penumbral contacts, 0.272281 for the total phase of solar eclipses.",
+    "shadow_enlargement": 0.011764706,
+    "oblateness_factor": 0.998340,
+    "moon_k": 0.2725076,
+    "moon_k_total": 0.272281,
+    "latitude_screen_degrees": 1.65,
+    "latitude_doc": "Syzygies with the Moon farther than this from the ecliptic cannot be eclipses (the limits are about 1.58° for solar and 1.08° (umbral) / 1.6° (penumbral) for lunar eclipses), so they are skipped before the search."
+  },
+  "radiant_above": 20.0,
+  "radiant_doc": "A meteor shower counts as visible when its radiant stands at least this high in a dark sky.",
+  "visibility": {
+    "doc": "An event is visible from a place if, within `hours` of it, the bodies stand `above` degrees high while the Sun is below `sun_below` degrees (eclipses and transits: while the bodies are up).",
+    "hours": 12,
+    "above": 5.0,
+    "sun_below": -6.0,
+    "step_minutes": 10
+  }
+}

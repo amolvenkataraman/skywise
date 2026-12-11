@@ -1,0 +1,61 @@
+{
+  "doc": "Every upstream source of the sky pack: where it is, its licence, the notice it asks for, and the day it was retrieved. The manifest and ATTRIBUTION.md are generated from this.",
+  "sources": {
+    "jpl-de440": {
+      "name": "JPL planetary and lunar ephemeris DE440 (de440s.bsp)",
+      "url": "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440s.bsp",
+      "licence": "US-Government-Work",
+      "attribution": "Positions from the JPL planetary and lunar ephemeris DE440 (Park, R. S., Folkner, W. M., Williams, J. G. & Boggs, D. H. 2021, AJ 161:105), courtesy NASA/JPL-Caltech.",
+      "share_alike": false,
+      "retrieved": "2026-12-11"
+    },
+    "iers-leap-seconds": {
+      "name": "IERS leap-seconds.list (Bulletin C)",
+      "url": "https://hpiers.obspm.fr/iers/bul/bulc/ntp/leap-seconds.list",
+      "licence": "Public-Domain",
+      "attribution": "",
+      "share_alike": false,
+      "retrieved": "2026-12-11"
+    },
+    "usno-historic-deltat": {
+      "name": "USNO historic ΔT (historic_deltat.data; McCarthy & Babcock 1986)",
+      "url": "https://maia.usno.navy.mil/ser7/historic_deltat.data",
+      "licence": "US-Government-Work",
+      "attribution": "ΔT before 1962 from the US Naval Observatory.",
+      "share_alike": false,
+      "retrieved": "2026-12-11"
+    },
+    "iers-eop-c04": {
+      "name": "IERS EOP 20 C04 Earth orientation series (eopc04.1962-now)",
+      "url": "https://hpiers.obspm.fr/iers/eop/eopc04/eopc04.1962-now",
+      "licence": "IERS-free-with-citation",
+      "attribution": "UT1−UTC from the IERS EOP 20 C04 series (IERS Earth Orientation Centre, Paris Observatory).",
+      "share_alike": false,
+      "retrieved": "2026-12-11"
+    },
+    "usno-tai-utc": {
+      "name": "USNO TAI−UTC history (tai-utc.dat)",
+      "url": "https://maia.usno.navy.mil/ser7/tai-utc.dat",
+      "licence": "US-Government-Work",
+      "attribution": "",
+      "share_alike": false,
+      "retrieved": "2026-12-11"
+    },
+    "iers-bulletin-a": {
+      "name": "IERS Bulletin A, USNO finals2000A.all (recent and predicted UT1−UTC)",
+      "url": "https://maia.usno.navy.mil/ser7/finals2000A.all",
+      "licence": "US-Government-Work",
+      "attribution": "Recent and predicted UT1−UTC from IERS Bulletin A (US Naval Observatory).",
+      "share_alike": false,
+      "retrieved": "2026-12-11"
+    },
+    "smh-2016": {
+      "name": "Stephenson, Morrison & Hohenkerk 2016, Proc. R. Soc. A 472:20160404 (long-term ΔT parabola)",
+      "url": "https://doi.org/10.1098/rspa.2016.0404",
+      "licence": "CC-BY-4.0",
+      "attribution": "ΔT after the last IERS prediction extrapolated with the curvature of Stephenson, Morrison & Hohenkerk (2016), CC BY 4.0.",
+      "share_alike": false,
+      "retrieved": "2026-12-11"
+    }
+  }
+}
