@@ -65,7 +65,7 @@ Measured on a 2019 laptop (Intel i7-9750H, one thread, Python 3.12, numpy 2.5), 
 | A year of sky events at one place (about 65) | 1.1 s |
 | `sky_alarm` for the next day and a half | 0.07 s |
 
-**Accuracy** (details in [docs/accuracy.md](docs/accuracy.md)):
+**Accuracy** (details in [docs/accuracy.md](https://github.com/amolvenkataraman/skywise/blob/main/docs/accuracy.md)):
 
 | | Compared with | Worst difference |
 |---|---|---|
@@ -187,7 +187,7 @@ hover text, are also out of scope.
 The pack is bundled in the wheel (`src/skywise/_pack`) and checked against its manifest
 (`skywise.default_pack().verify()`). `$SKYWISE_PACK` or `skywise.use_pack(folder)` points at
 another pack. Its format and the Chebyshev table layout are in
-[docs/pack-format.md](docs/pack-format.md), so a reader in another language needs only the
+[docs/pack-format.md](https://github.com/amolvenkataraman/skywise/blob/main/docs/pack-format.md), so a reader in another language needs only the
 manifest and the `.npy` files.
 
 | Source | Use | Terms |
